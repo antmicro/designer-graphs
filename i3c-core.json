@@ -2,6 +2,104 @@
     "version": "20250623.14",
     "nodes": [
         {
+            "name": "Guineveer",
+            "layer": "",
+            "category": "Complex devices",
+            "description": "",
+            "interfaces": [],
+            "properties": [],
+            "subgraphId": "ebbfae16-85b2-4e3a-a1ec-ffc45380e180"
+        },
+        {
+            "name": "VeeR EL2",
+            "layer": "",
+            "category": "HW Blocks/Core",
+            "description": "",
+            "interfaces": [
+                {
+                    "name": "ifu_axi",
+                    "direction": "inout"
+                },
+                {
+                    "name": "lsu_axi",
+                    "direction": "inout"
+                }
+            ],
+            "properties": []
+        },
+        {
+            "name": "AXI Interconnect",
+            "layer": "",
+            "category": "HW Blocks/Interconnects",
+            "description": "",
+            "interfaces": [
+                {
+                    "name": "veer_ifu",
+                    "direction": "inout"
+                },
+                {
+                    "name": "veer_isu",
+                    "direction": "inout"
+                },
+                {
+                    "name": "i3c",
+                    "direction": "inout"
+                },
+                {
+                    "name": "uart",
+                    "direction": "inout"
+                },
+                {
+                    "name": "mem",
+                    "direction": "inout"
+                }
+            ],
+            "properties": []
+        },
+        {
+            "name": "AXI/AHB Bridge",
+            "layer": "",
+            "category": "HW Blocks/Other",
+            "description": "",
+            "interfaces": [
+                {
+                    "name": "axi",
+                    "direction": "inout"
+                },
+                {
+                    "name": "ahb",
+                    "direction": "inout"
+                }
+            ],
+            "properties": []
+        },
+        {
+            "name": "Guineveer SRAM",
+            "layer": "",
+            "category": "HW Blocks/SRAM",
+            "description": "",
+            "interfaces": [
+                {
+                    "name": "axi",
+                    "direction": "inout"
+                }
+            ],
+            "properties": []
+        },
+        {
+            "name": "OpenTItan UART",
+            "layer": "",
+            "category": "HW Blocks/UART",
+            "description": "",
+            "interfaces": [
+                {
+                    "name": "ahb",
+                    "direction": "inout"
+                }
+            ],
+            "properties": []
+        },
+        {
             "name": "caliptra_prim_generic_flop",
             "layer": "caliptra_prim_generic_flop",
             "category": "HW Blocks/RTL",
@@ -15,7 +113,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -23,7 +121,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -31,7 +129,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -39,7 +137,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -98,7 +196,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -106,7 +204,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -114,7 +212,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -122,7 +220,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -181,7 +279,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -189,7 +287,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -197,7 +295,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -205,7 +303,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -269,7 +367,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -277,7 +375,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -285,7 +383,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -293,7 +391,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -412,7 +510,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -420,7 +518,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -428,7 +526,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -436,7 +534,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -572,7 +670,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -580,7 +678,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -588,7 +686,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -596,7 +694,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -770,7 +868,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -778,7 +876,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -786,7 +884,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -794,7 +892,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -873,7 +971,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -881,7 +979,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -889,7 +987,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -897,7 +995,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -995,7 +1093,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1003,7 +1101,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1011,7 +1109,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1019,7 +1117,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1129,7 +1227,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1137,7 +1235,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1145,7 +1243,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1153,7 +1251,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1302,7 +1400,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1310,7 +1408,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1318,7 +1416,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1326,7 +1424,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1436,7 +1534,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1444,7 +1542,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1452,7 +1550,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1460,7 +1558,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1515,7 +1613,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1523,7 +1621,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1531,7 +1629,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1539,7 +1637,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1587,7 +1685,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1595,7 +1693,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1611,7 +1709,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1872,7 +1970,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1880,7 +1978,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -1896,7 +1994,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -2001,7 +2099,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -2009,7 +2107,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -2326,7 +2424,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -2334,7 +2432,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -2350,7 +2448,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 96.0,
+                            "default": 96,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -2502,7 +2600,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -2510,7 +2608,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -2526,7 +2624,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -2717,7 +2815,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -2741,7 +2839,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 84.0,
+                            "default": 84,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -3278,7 +3376,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -3286,7 +3384,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -3834,7 +3932,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -3842,7 +3940,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -3858,7 +3956,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4371,7 +4469,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4610,7 +4708,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4618,7 +4716,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4634,7 +4732,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4725,7 +4823,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4733,7 +4831,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4741,7 +4839,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4749,7 +4847,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4840,7 +4938,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4848,7 +4946,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4856,7 +4954,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4864,7 +4962,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4927,7 +5025,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4943,7 +5041,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 80.0,
+                            "default": 80,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -4951,7 +5049,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -5152,7 +5250,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -5344,7 +5442,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -5679,7 +5777,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -5687,7 +5785,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -5703,7 +5801,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -5970,7 +6068,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -5978,7 +6076,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -6102,7 +6200,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 85.0,
+                            "default": 85,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -6364,7 +6462,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -6490,7 +6588,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -6661,7 +6759,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -6669,7 +6767,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -6685,7 +6783,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -6783,7 +6881,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -6791,7 +6889,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -6807,7 +6905,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -6929,7 +7027,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -7034,7 +7132,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -7042,7 +7140,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -7145,7 +7243,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -7869,7 +7967,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -7877,7 +7975,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -7893,7 +7991,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8215,7 +8313,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8223,7 +8321,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8239,7 +8337,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 80.0,
+                            "default": 80,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8314,7 +8412,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8322,7 +8420,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 90.0,
+                            "default": 90,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8338,7 +8436,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8427,7 +8525,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8435,7 +8533,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8733,7 +8831,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8741,7 +8839,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8749,7 +8847,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -8757,7 +8855,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -9107,7 +9205,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 62.0,
+                            "default": 62,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -9371,7 +9469,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -9379,7 +9477,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -9387,7 +9485,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -9395,7 +9493,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -10002,7 +10100,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -10010,7 +10108,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -10018,7 +10116,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -10026,7 +10124,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -10785,7 +10883,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -10793,7 +10891,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -10809,7 +10907,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -11337,7 +11435,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -11345,7 +11443,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -12039,7 +12137,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -12047,7 +12145,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -12055,7 +12153,7 @@
                         {
                             "name": "Toggle coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -12063,7 +12161,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -12704,7 +12802,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -12712,7 +12810,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -12728,7 +12826,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -13671,7 +13769,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -13679,7 +13777,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -13695,7 +13793,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -14088,7 +14186,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -14096,7 +14194,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -14112,7 +14210,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -14175,7 +14273,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -14183,7 +14281,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -14199,7 +14297,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -14365,6 +14463,13 @@
                 }
             ],
             "interfaces": [
+                {
+                    "name": "axi",
+                    "direction": "inout",
+                    "side": "left",
+                    "maxConnectionsCount": -1,
+                    "override": false
+                },
                 {
                     "name": "araddr_i",
                     "direction": "inout",
@@ -14694,7 +14799,7 @@
                         {
                             "name": "Line coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -14702,7 +14807,7 @@
                         {
                             "name": "Branch coverage",
                             "type": "slider",
-                            "default": 0.0,
+                            "default": 0,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -14718,7 +14823,7 @@
                         {
                             "name": "Cond coverage",
                             "type": "slider",
-                            "default": 100.0,
+                            "default": 100,
                             "description": "Code coverage for module",
                             "min": 0,
                             "max": 100
@@ -15106,6 +15211,68 @@
                 "github": "chipsalliance/i3c-core/blob/main/src/i3c_wrapper.sv#L4-L297",
                 "coverage": "src%2Fi3c_wrapper.sv#L4"
             }
+        },
+        {
+            "category": "Boards/ZynqMP ZCU106",
+            "icon": "https://raw.githubusercontent.com/antmicro/designer-media-files/main/zynqmp-zcu106.webp",
+            "isCategory": true,
+            "urls": {
+                "designer_device": "zynqmp-zcu106"
+            },
+            "name": "ZynqMP ZCU106",
+            "subgraphId": "b04953c9-2920-4f7e-8248-1423ad6fcb36"
+        },
+        {
+            "category": "Complex devices/ZCU106 I3C Controller Setup",
+            "isCategory": true,
+            "name": "ZCU106 I3C Controller Setup",
+            "subgraphId": "d089b98b-c79a-4c42-98ca-798d458d8def"
+        },
+        {
+            "name": "Sullins PPPC062LJBN-RC",
+            "layer": "",
+            "category": "Connectors",
+            "description": "",
+            "interfaces": [
+                {
+                    "name": "gpio header",
+                    "side": "right",
+                    "direction": "inout",
+                    "maxConnectionsCount": 0
+                },
+                {
+                    "name": "i3c",
+                    "direction": "inout",
+                    "side": "left",
+                    "maxConnectionsCount": 0
+                }
+            ],
+            "properties": [],
+            "style": [
+                "__edited"
+            ]
+        },
+        {
+            "name": "I3C test system",
+            "isCategory": true,
+            "category": "Complex devices/I3C test system",
+            "subgraphId": "4044be41-ff1f-4690-850a-7b602035a7f8"
+        },
+        {
+            "name": "Debug Toolkit",
+            "layer": "",
+            "category": "Boards",
+            "description": "",
+            "interfaces": [],
+            "properties": []
+        },
+        {
+            "name": "NXP Semiconductors MIMXRT685-EVK",
+            "layer": "",
+            "category": "Boards",
+            "description": "",
+            "interfaces": [],
+            "properties": []
         }
     ],
     "metadata": {
@@ -15143,9 +15310,749 @@
                     "reset"
                 ]
             }
-        ]
+        ],
+        "editableTypes": true
     },
     "graphs": [
+        {
+            "id": "ebbfae16-85b2-4e3a-a1ec-ffc45380e180",
+            "name": "Guineveer",
+            "nodes": [
+                {
+                    "id": "2ed71803-b8a5-41a8-9b5b-14bd4310414a",
+                    "position": {
+                        "x": -180,
+                        "y": 43
+                    },
+                    "width": 300,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "axi",
+                            "id": "149b9e06-3870-4ad3-a1c4-16297b7e2d57",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 0
+                        },
+                        {
+                            "name": "araddr_i",
+                            "id": "081b76ff-ee47-4ac4-a1c2-22807c9a12d0",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 1
+                        },
+                        {
+                            "name": "arlen_i",
+                            "id": "b8d20547-afcf-443b-958d-39fba32d229b",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 2
+                        },
+                        {
+                            "name": "arid_i",
+                            "id": "4087a405-aab1-4f5e-8852-1208b17b69bb",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 3
+                        },
+                        {
+                            "name": "arvalid_i",
+                            "id": "ee59a942-40f6-4f7e-a3f0-5059137876e1",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 4
+                        },
+                        {
+                            "name": "rdata_o",
+                            "id": "2b98bffd-330a-4b1d-a218-24c4321ed836",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 5
+                        },
+                        {
+                            "name": "rid_o",
+                            "id": "d7ca8793-d2ce-44ed-8dfd-b4a8af0d65c3",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 6
+                        },
+                        {
+                            "name": "rlast_o",
+                            "id": "16845c66-2790-4c97-80c1-2c63b1cdb12e",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 7
+                        },
+                        {
+                            "name": "rready_i",
+                            "id": "c85a3153-16e1-41ce-a1fd-4f5eb6cd31cc",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 8
+                        },
+                        {
+                            "name": "awsize_i",
+                            "id": "9ee38b70-1357-44e7-8d46-e9a668a7a406",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 9
+                        },
+                        {
+                            "name": "awuser_i",
+                            "id": "9c78af41-f2e1-49bc-b38a-9f561d76d912",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 10
+                        },
+                        {
+                            "name": "awlock_i",
+                            "id": "de7cd281-cecd-487e-8cd8-eee40bc8fe6d",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 11
+                        },
+                        {
+                            "name": "awready_o",
+                            "id": "8ecf86fa-86a6-4d46-b6b5-a1e1500e758b",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 12
+                        },
+                        {
+                            "name": "wstrb_i",
+                            "id": "795e632b-fc38-41c8-8595-dcd6322572de",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 13
+                        },
+                        {
+                            "name": "wlast_i",
+                            "id": "169f0bd6-3c31-41d1-8918-6fb3b82ccfb9",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 14
+                        },
+                        {
+                            "name": "wready_o",
+                            "id": "b3a19963-73fe-4934-9bd9-6a16b25f0d73",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 15
+                        },
+                        {
+                            "name": "bid_o",
+                            "id": "8105cc15-1968-4a35-80ff-c8063f4bc88c",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 16
+                        },
+                        {
+                            "name": "bvalid_o",
+                            "id": "0a1465c0-9b37-49ea-83fa-2a9ac0a49780",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 17
+                        },
+                        {
+                            "name": "disable_id_filtering_i",
+                            "id": "b39550ce-54f8-4063-a015-a6d560996c61",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 18
+                        },
+                        {
+                            "name": "i3c_scl_i",
+                            "id": "ba11ea01-6a8a-4225-9e5a-a64bf560a9eb",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 19
+                        },
+                        {
+                            "name": "i3c_sda_i",
+                            "id": "8b0c6009-81b8-430b-8034-ca9a91106d26",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 20
+                        },
+                        {
+                            "name": "sel_od_pp_o",
+                            "id": "063b025b-46d9-483c-a4fa-e3dc32503bd7",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 21
+                        },
+                        {
+                            "name": "recovery_image_activated_o",
+                            "id": "caa92f93-5bf9-460e-9680-c728f7fae362",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 22
+                        },
+                        {
+                            "name": "arsize_i",
+                            "id": "f3f9a401-d95f-42be-a0e5-1879b8f2c9b2",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 1
+                        },
+                        {
+                            "name": "aruser_i",
+                            "id": "9f444233-10f5-4214-af53-d2911036392f",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 2
+                        },
+                        {
+                            "name": "arlock_i",
+                            "id": "a8062399-91e5-4780-9148-7d5c22f66c7e",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 3
+                        },
+                        {
+                            "name": "arready_o",
+                            "id": "00afb342-8582-435d-97f5-6eb5c9500f56",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 4
+                        },
+                        {
+                            "name": "rresp_o",
+                            "id": "8adfcae4-d9df-4c13-8f77-1d579dd0fb3b",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 5
+                        },
+                        {
+                            "name": "ruser_o",
+                            "id": "1c8b3d51-df34-47d2-92f2-6baa51ec35fc",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 6
+                        },
+                        {
+                            "name": "rvalid_o",
+                            "id": "f44083ff-4500-40b7-a68b-866be712219e",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 7
+                        },
+                        {
+                            "name": "awaddr_i",
+                            "id": "85a5963c-f80b-4e74-90f6-87399ea8d5bf",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 8
+                        },
+                        {
+                            "name": "awlen_i",
+                            "id": "74c8e297-46c3-4eaf-bc1d-34018009c097",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 9
+                        },
+                        {
+                            "name": "awid_i",
+                            "id": "7300d96d-6cde-4bbe-b16a-9eb846dffb06",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 10
+                        },
+                        {
+                            "name": "awvalid_i",
+                            "id": "012c439b-b6c1-4c8b-bad5-9d3633e4b5a1",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 11
+                        },
+                        {
+                            "name": "wdata_i",
+                            "id": "bac70f93-dbf2-4961-8562-bea3c307cea1",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 12
+                        },
+                        {
+                            "name": "wuser_i",
+                            "id": "b0eadb47-a1b8-4017-ae78-9e0ab21cede5",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 13
+                        },
+                        {
+                            "name": "wvalid_i",
+                            "id": "271e55da-0d69-4351-aba3-5ce873fe085c",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 14
+                        },
+                        {
+                            "name": "bresp_o",
+                            "id": "6a4259de-0a33-4725-962e-eab6ae61c5d0",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 15
+                        },
+                        {
+                            "name": "buser_o",
+                            "id": "cf2c5123-84eb-4845-beb0-7722fa202514",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 16
+                        },
+                        {
+                            "name": "bready_i",
+                            "id": "9381d9ce-e59f-479c-9f0c-1b7788bbbf02",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 17
+                        },
+                        {
+                            "name": "priv_ids_i",
+                            "id": "9af21235-ac99-48d5-94dc-33364c4564a4",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 18
+                        },
+                        {
+                            "name": "i3c_scl_o",
+                            "id": "9ebe8742-c57e-4acf-bf72-c536927f30d8",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 19
+                        },
+                        {
+                            "name": "i3c_sda_o",
+                            "id": "659fe13e-93b3-403f-839c-44c35052b506",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 20
+                        },
+                        {
+                            "name": "recovery_payload_available_o",
+                            "id": "d96fd16e-985c-402b-828e-a04d98ea99a0",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 21
+                        },
+                        {
+                            "name": "irq_o",
+                            "id": "b8c6f82d-f2f3-4aca-9354-d391bd1aed47",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 22
+                        }
+                    ],
+                    "properties": [
+                        {
+                            "name": "Show module coverage",
+                            "id": "f742f7fa-f732-456f-ad01-ce70b882217b",
+                            "value": false,
+                            "hidden": false
+                        },
+                        {
+                            "name": "Line coverage",
+                            "id": "6860a858-13c0-4755-b9f2-794aef456414",
+                            "value": 0,
+                            "hidden": true
+                        },
+                        {
+                            "name": "Branch coverage",
+                            "id": "5b85b80a-b7f5-40c2-aaed-b799f7d480f6",
+                            "value": 0,
+                            "hidden": true
+                        },
+                        {
+                            "name": "Toggle coverage",
+                            "id": "8992f453-ed5f-4cf5-8232-ee5d790089b0",
+                            "value": 63.991302703724706,
+                            "hidden": true
+                        },
+                        {
+                            "name": "Cond coverage",
+                            "id": "9aaca627-8bdb-467e-a118-46c61f3df6f3",
+                            "value": 0,
+                            "hidden": true
+                        },
+                        {
+                            "name": "Show module parameters",
+                            "id": "134a30cf-a642-48e1-9739-375b154014d2",
+                            "value": false,
+                            "hidden": false
+                        },
+                        {
+                            "name": "AxiDataWidth",
+                            "id": "b836fe18-6f70-46e9-8b2f-1fad65fe813e",
+                            "value": " 32",
+                            "hidden": true
+                        },
+                        {
+                            "name": "AxiAddrWidth",
+                            "id": "20a9d8af-fff4-4c88-85aa-53e60d3c9c7d",
+                            "value": " 12",
+                            "hidden": true
+                        },
+                        {
+                            "name": "AxiUserWidth",
+                            "id": "3e92f8ab-6169-43e1-8f1b-3bfe28cc7279",
+                            "value": " 32",
+                            "hidden": true
+                        },
+                        {
+                            "name": "AxiIdWidth",
+                            "id": "057faf69-ded1-4685-8ac1-0669daff15c7",
+                            "value": " 8",
+                            "hidden": true
+                        },
+                        {
+                            "name": "NumPrivIds",
+                            "id": "3839b388-dc87-4104-9d7a-fcab10590b34",
+                            "value": " 4",
+                            "hidden": true
+                        },
+                        {
+                            "name": "DatAw",
+                            "id": "11f730ed-9316-44bb-9dc5-dc4ce0dd51eb",
+                            "value": " i3c_pkg::DatAw",
+                            "hidden": true
+                        },
+                        {
+                            "name": "DctAw",
+                            "id": "183ab8b1-735b-4057-bb2e-dd2172e3589f",
+                            "value": " i3c_pkg::DctAw",
+                            "hidden": true
+                        },
+                        {
+                            "name": "CsrAddrWidth",
+                            "id": "b886570e-fc9e-4b58-97c1-91ab129198d2",
+                            "value": " I3CCSR_pkg::I3CCSR_MIN_ADDR_WIDTH",
+                            "hidden": true
+                        },
+                        {
+                            "name": "CsrDataWidth",
+                            "id": "d58df645-ee76-44d9-b8bc-590e8ce38164",
+                            "value": " I3CCSR_pkg::I3CCSR_DATA_WIDTH",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiRxDescFifoDepth",
+                            "id": "583867e9-b703-44eb-a5b7-38911a87e6ca",
+                            "value": " 64",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiTxDescFifoDepth",
+                            "id": "687cdd20-6dd6-411b-8227-e60f537169f7",
+                            "value": " 64",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiRxFifoDepth",
+                            "id": "6e82dff2-a24e-4372-b48c-8819617e3e45",
+                            "value": " 64",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiTxFifoDepth",
+                            "id": "36d7d38e-7424-4f2f-8427-41ddef5ded30",
+                            "value": " 64",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiIbiFifoDepth",
+                            "id": "695cfb95-f778-428c-8e1b-12347aa63800",
+                            "value": " 64",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiTxDescFifoDepthWidth",
+                            "id": "fba6ed73-6517-4e7f-8a4e-02b3929b08fa",
+                            "value": " $clog2(TtiTxDescFifoDepth + 1)",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiRxDescFifoDepthWidth",
+                            "id": "5a76d46f-e32b-472f-9c46-84a5704994d0",
+                            "value": " $clog2(TtiRxDescFifoDepth + 1)",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiTxFifoDepthWidth",
+                            "id": "78cefecc-9628-41cc-8287-5d5c951004ec",
+                            "value": " $clog2(TtiTxFifoDepth + 1)",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiRxFifoDepthWidth",
+                            "id": "4b1625b9-dd60-4e37-a53b-a1a07f2d565d",
+                            "value": " $clog2(TtiRxFifoDepth + 1)",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiIbiFifoDepthWidth",
+                            "id": "a86cf110-97d7-4dd3-932a-f62c1b63655a",
+                            "value": " $clog2(TtiIbiFifoDepth + 1)",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiRxDescDataWidth",
+                            "id": "e666c585-a18a-4efc-b113-9818c474d23d",
+                            "value": " 32",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiTxDescDataWidth",
+                            "id": "4ecd09d5-fb6e-4876-9b74-37ec8dc58e60",
+                            "value": " 32",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiRxDataWidth",
+                            "id": "52f5e90e-fd7e-43f8-b882-d5d949481c59",
+                            "value": " 32",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiTxDataWidth",
+                            "id": "4ae94352-0d72-432c-a3d3-d4928682fd6b",
+                            "value": " 32",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiIbiDataWidth",
+                            "id": "e635a9c1-f295-4756-8029-2510a80c716e",
+                            "value": " 32",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiRxDescThldWidth",
+                            "id": "a1baa71c-e59c-4bff-ab17-02467f5e1687",
+                            "value": " 8",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiTxDescThldWidth",
+                            "id": "3addbc4f-8f82-4ce8-9d44-63f894191b45",
+                            "value": " 8",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiRxThldWidth",
+                            "id": "326a3504-c081-4e89-a660-8fc767e47c1c",
+                            "value": " 3",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiTxThldWidth",
+                            "id": "256c71bb-afa8-4fb5-be86-638b12b4f70b",
+                            "value": " 3",
+                            "hidden": true
+                        },
+                        {
+                            "name": "TtiIbiThldWidth",
+                            "id": "9bc404f0-248d-46b4-9fc4-540868503bc2",
+                            "value": " 8",
+                            "hidden": true
+                        },
+                        {
+                            "name": "IndirectFifoDepth",
+                            "id": "9f21e7ac-85f1-4b74-84cb-a726fac68415",
+                            "value": " 64",
+                            "hidden": true
+                        }
+                    ],
+                    "enabledInterfaceGroups": [],
+                    "name": "Chipsalliance I3C Core",
+                    "instanceName": "Chipsalliance I3C Core",
+                    "subgraph": "848d25eb-09f6-4814-8286-b69fc51f3e24"
+                },
+                {
+                    "id": "654d6147-b279-4c26-ada9-14c7e8f3a30c",
+                    "position": {
+                        "x": -173,
+                        "y": -210
+                    },
+                    "width": 300,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "ifu_axi",
+                            "id": "edf8c394-07f3-4687-be34-2ffdaa3d41ee",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 0
+                        },
+                        {
+                            "name": "lsu_axi",
+                            "id": "deccf2b4-e753-4ad6-beb7-a4ea1bd367bf",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 1
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "name": "VeeR EL2",
+                    "instanceName": "VeeR EL2"
+                },
+                {
+                    "id": "c49f5a82-ded1-459b-8823-23a523b1284c",
+                    "position": {
+                        "x": 352,
+                        "y": -210
+                    },
+                    "width": 300,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "veer_ifu",
+                            "id": "08968197-90fe-4024-bbd7-035d0c20d76e",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 0
+                        },
+                        {
+                            "name": "veer_isu",
+                            "id": "51e0670f-6e6b-47d9-b06d-28e210f9636f",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 1
+                        },
+                        {
+                            "name": "i3c",
+                            "id": "e2509262-6ee6-4e65-9b29-0f728426253f",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 2
+                        },
+                        {
+                            "name": "uart",
+                            "id": "5c4546fa-774e-46cb-92f3-82fc0637f56d",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 1
+                        },
+                        {
+                            "name": "mem",
+                            "id": "d9160f6b-9977-4625-95b7-7f41b04f6d93",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 0
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "name": "AXI Interconnect",
+                    "instanceName": "AXI Interconnect"
+                },
+                {
+                    "id": "fe157f36-8db1-4a7c-ad18-b24e20377562",
+                    "position": {
+                        "x": 826,
+                        "y": -81
+                    },
+                    "width": 300,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "axi",
+                            "id": "cd64c91b-f8ea-447b-8d5e-f241643d3180",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 0
+                        },
+                        {
+                            "name": "ahb",
+                            "id": "3f1b4cff-0279-4c4b-a44c-9ae7957c102b",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 0
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "name": "AXI/AHB Bridge",
+                    "instanceName": "AXI/AHB Bridge"
+                },
+                {
+                    "id": "6223a609-0f14-43d8-a877-66f05f96e77f",
+                    "position": {
+                        "x": 827,
+                        "y": -257
+                    },
+                    "width": 300,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "axi",
+                            "id": "0a733b59-f3a2-43ce-9382-ebd0cf25c564",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 0
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "name": "Guineveer SRAM",
+                    "instanceName": "Guineveer SRAM"
+                },
+                {
+                    "id": "f8413091-28be-401c-9b0d-37b7049bdd7c",
+                    "position": {
+                        "x": 1253,
+                        "y": -81
+                    },
+                    "width": 300,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "ahb",
+                            "id": "6f5cd7b1-d80b-4a35-b73c-135bbbcfdfa5",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 0
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "name": "OpenTItan UART",
+                    "instanceName": "OpenTItan UART"
+                }
+            ],
+            "groups": [],
+            "connections": [
+                {
+                    "id": "c4456f35-5730-4614-b4e4-671da0a19019",
+                    "from": "149b9e06-3870-4ad3-a1c4-16297b7e2d57",
+                    "to": "e2509262-6ee6-4e65-9b29-0f728426253f"
+                },
+                {
+                    "id": "ef647988-b12e-440c-b768-dabdae47b434",
+                    "from": "deccf2b4-e753-4ad6-beb7-a4ea1bd367bf",
+                    "to": "51e0670f-6e6b-47d9-b06d-28e210f9636f"
+                },
+                {
+                    "id": "3341ff5c-57af-48e1-97f4-1bcc2048a873",
+                    "from": "edf8c394-07f3-4687-be34-2ffdaa3d41ee",
+                    "to": "08968197-90fe-4024-bbd7-035d0c20d76e"
+                },
+                {
+                    "id": "92ba54c6-262d-48fc-bfc7-273ddd0c096d",
+                    "from": "0a733b59-f3a2-43ce-9382-ebd0cf25c564",
+                    "to": "d9160f6b-9977-4625-95b7-7f41b04f6d93"
+                },
+                {
+                    "id": "299e42b3-3730-42ef-9381-833309a1aa56",
+                    "from": "5c4546fa-774e-46cb-92f3-82fc0637f56d",
+                    "to": "cd64c91b-f8ea-447b-8d5e-f241643d3180"
+                },
+                {
+                    "id": "1c4b3dc0-cbdf-4a3d-a9e3-e235757431d0",
+                    "from": "3f1b4cff-0279-4c4b-a44c-9ae7957c102b",
+                    "to": "6f5cd7b1-d80b-4a35-b73c-135bbbcfdfa5"
+                }
+            ]
+        },
         {
             "connections": [
                 {
@@ -17570,7 +18477,8 @@
                         }
                     ],
                     "twoColumn": true,
-                    "width": 200
+                    "width": 200,
+                    "subgraph": "02143333-4a47-4af6-8d05-38aff2588a75"
                 },
                 {
                     "enabledInterfaceGroups": [],
@@ -17598,7 +18506,8 @@
                         }
                     ],
                     "twoColumn": true,
-                    "width": 200
+                    "width": 200,
+                    "subgraph": "234199d7-f81f-48e5-b8c5-a0690e856844"
                 },
                 {
                     "enabledInterfaceGroups": [],
@@ -17888,7 +18797,8 @@
                         }
                     ],
                     "twoColumn": true,
-                    "width": 200
+                    "width": 200,
+                    "subgraph": "ffcdb2be-8235-4b53-858e-0323460e4072"
                 },
                 {
                     "enabledInterfaceGroups": [],
@@ -19257,7 +20167,8 @@
                         }
                     ],
                     "twoColumn": true,
-                    "width": 200
+                    "width": 200,
+                    "subgraph": "15d6a412-1d21-4dfa-8add-f770163d5858"
                 }
             ]
         },
@@ -22588,7 +23499,8 @@
                         }
                     ],
                     "twoColumn": true,
-                    "width": 200
+                    "width": 200,
+                    "subgraph": "fc891559-dacb-4104-928d-d5333e472f1f"
                 },
                 {
                     "enabledInterfaceGroups": [],
@@ -23120,7 +24032,8 @@
                         }
                     ],
                     "twoColumn": true,
-                    "width": 200
+                    "width": 200,
+                    "subgraph": "95484b9e-29c6-4e6a-8f4a-f5ca267c7f6e"
                 }
             ]
         },
@@ -31990,6 +32903,236 @@
                     "width": 200
                 }
             ]
+        },
+        {
+            "id": "d089b98b-c79a-4c42-98ca-798d458d8def",
+            "name": "ZCU106 I3C Controller Setup",
+            "nodes": [
+                {
+                    "id": "97925602-da8e-47c8-894a-78303543078e",
+                    "position": {
+                        "x": 1685,
+                        "y": 321
+                    },
+                    "width": 300,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "gpio header",
+                            "id": "47504bcd-163f-4410-8f1e-fe376087b141",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 0,
+                            "hidden": false
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "name": "PMOD I3C Sensor Board",
+                    "instanceName": "PMOD I3C Sensor Board"
+                },
+                {
+                    "id": "3dc1f376-22d3-4208-941d-1695b6c8ef19",
+                    "position": {
+                        "x": 1149,
+                        "y": 321
+                    },
+                    "width": 0,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "gpio header",
+                            "id": "2aa20625-41f7-40b4-806c-bfdb81790c97",
+                            "direction": "inout",
+                            "side": "right",
+                            "hidden": false
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "views": [],
+                    "name": "ZynqMP ZCU106",
+                    "instanceName": "ZynqMP ZCU106",
+                    "subgraph": "b04953c9-2920-4f7e-8248-1423ad6fcb36"
+                }
+            ],
+            "groups": [],
+            "connections": [
+                {
+                    "id": "88d79d49-6705-411d-aa73-7e85dd6117cd",
+                    "from": "2aa20625-41f7-40b4-806c-bfdb81790c97",
+                    "to": "47504bcd-163f-4410-8f1e-fe376087b141"
+                }
+            ]
+        },
+        {
+            "id": "b04953c9-2920-4f7e-8248-1423ad6fcb36",
+            "name": "ZynqMP ZCU106",
+            "nodes": [
+                {
+                    "id": "6df859f8-9cdb-5a51-8305-11717ea4cd6e",
+                    "position": {
+                        "x": 1553,
+                        "y": 365
+                    },
+                    "width": 0,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "i3c",
+                            "id": "75a49e80-e288-53d5-8c87-9ffa2004f1f3",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 0,
+                            "hidden": false
+                        },
+                        {
+                            "name": "gpio header",
+                            "externalName": "gpio header",
+                            "id": "bd65c8d5-368b-51e8-a5d5-a4e1c852a602",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 0,
+                            "hidden": false
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "views": [],
+                    "name": "Sullins PPPC062LJBN-RC",
+                    "instanceName": "Sullins PPPC062LJBN-RC"
+                },
+                {
+                    "id": "cf2fe2be-929b-5a95-bdd3-29cdf19c01bf",
+                    "position": {
+                        "x": 1122,
+                        "y": 365
+                    },
+                    "width": 0,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "io",
+                            "id": "3b966791-53d8-5b6c-ac9c-f2ba408a7c62",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 0,
+                            "hidden": false
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "views": [],
+                    "name": "AMD XCZU7EV-2FFVC1156I",
+                    "instanceName": "AMD-Xilinx XCZU7EV-2FFVC1156I"
+                }
+            ],
+            "groups": [],
+            "connections": []
+        },
+        {
+            "id": "4044be41-ff1f-4690-850a-7b602035a7f8",
+            "name": "I3C test system",
+            "nodes": [
+                {
+                    "id": "f2a74f34-f281-59af-9447-c7ef24243021",
+                    "position": {
+                        "x": 879,
+                        "y": 418
+                    },
+                    "width": 0,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "gpio header",
+                            "id": "bd65c8d5-368b-51e8-a5d5-a4e1c852a602",
+                            "direction": "inout",
+                            "side": "right",
+                            "hidden": false
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "views": [],
+                    "name": "ZynqMP ZCU106",
+                    "instanceName": "ZynqMP ZCU106",
+                    "subgraph": "b04953c9-2920-4f7e-8248-1423ad6fcb36"
+                },
+                {
+                    "id": "18f1f96b-60c6-5327-953c-2ed71a15f744",
+                    "position": {
+                        "x": 1569,
+                        "y": 418
+                    },
+                    "width": 0,
+                    "twoColumn": true,
+                    "interfaces": [
+                        {
+                            "name": "gpio header",
+                            "id": "a3bfc428-3281-5ab3-a258-9d3e637a32fe",
+                            "direction": "inout",
+                            "side": "left",
+                            "sidePosition": 0,
+                            "hidden": false
+                        },
+                        {
+                            "name": "wire to board",
+                            "id": "07a6d65c-eba5-5896-bc17-83ca0fb01654",
+                            "direction": "inout",
+                            "side": "right",
+                            "sidePosition": 0,
+                            "hidden": false
+                        }
+                    ],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "views": [],
+                    "name": "PMOD I3C Driver",
+                    "instanceName": "PMOD I3C Driver"
+                },
+                {
+                    "id": "cb53c1f6-a7ba-474c-a2ab-ab2183d82b56",
+                    "position": {
+                        "x": 877,
+                        "y": 613
+                    },
+                    "width": 0,
+                    "twoColumn": true,
+                    "interfaces": [],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "views": [],
+                    "name": "Debug Toolkit",
+                    "instanceName": "Debug Toolkit"
+                },
+                {
+                    "id": "7cf71afb-d0af-40a7-9949-98b2bf38514e",
+                    "position": {
+                        "x": 878,
+                        "y": 744
+                    },
+                    "width": 0,
+                    "twoColumn": true,
+                    "interfaces": [],
+                    "properties": [],
+                    "enabledInterfaceGroups": [],
+                    "views": [],
+                    "name": "NXP Semiconductors MIMXRT685-EVK",
+                    "instanceName": "NXP Semiconductors MIMXRT685-EVK"
+                }
+            ],
+            "groups": [],
+            "connections": [
+                {
+                    "id": "82dbb0f0-dcc4-4504-a3f3-8ab96234a071",
+                    "from": "a3bfc428-3281-5ab3-a258-9d3e637a32fe",
+                    "to": "bd65c8d5-368b-51e8-a5d5-a4e1c852a602"
+                }
+            ]
         }
+    ],
+    "entryGraph": "d089b98b-c79a-4c42-98ca-798d458d8def",
+    "include": [
+        "relative://vsd-data/components-specification.json"
     ]
 }
